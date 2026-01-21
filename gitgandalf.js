@@ -46,3 +46,7 @@ process.stdin.on("end", () => {
 
     process.exit(0);
 });
+
+console.log(input, "input")
+// Just adding a new changes
+// New changes
